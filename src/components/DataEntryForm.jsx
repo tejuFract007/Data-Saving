@@ -86,30 +86,30 @@ export function DataEntryForm({ onSave, records = [] }) {
         : (records[currentIndex]?.id || (records.length - currentIndex));
 
     const InputField = ({ label, id, type = "text", ...rest }) => (
-        <div className="flex items-center gap-2">
-            <label htmlFor={id} className="w-24 text-sm font-medium text-slate-700 whitespace-nowrap">{label}:</label>
+        <div className="flex items-center">
+            <label htmlFor={id} className="w-28 text-sm text-slate-700 font-normal">{label}:</label>
             <input
                 id={id}
                 type={type}
-                className="flex-1 px-2 py-1 border border-blue-300 rounded-sm focus:outline-none focus:border-blue-500 text-sm"
+                className="flex-1 h-8 px-2 border border-slate-400 rounded-none focus:outline-none focus:border-blue-600 text-sm"
                 {...rest}
             />
         </div>
     );
 
     return (
-        <div className="bg-white p-6 rounded shadow-sm w-full max-w-6xl mx-auto">
-            <div className="mb-6">
+        <div className="w-full max-w-7xl mx-auto px-4 py-8 bg-white min-h-screen">
+            <div className="mb-8 pl-1">
                 <h1 className="text-xl font-bold text-slate-800">Crowd Manpower and security services pvt Ltd</h1>
             </div>
 
-            <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
+            <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
                 {/* Grid Layout */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-4">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-6">
 
                     {/* Row 1 */}
-                    <div className="flex items-center gap-2">
-                        <span className="w-24 text-sm font-medium text-slate-700">Sr No:</span>
+                    <div className="flex items-center">
+                        <span className="w-28 text-sm text-slate-700 font-normal">Sr No:</span>
                         <span className="font-semibold text-slate-900">{displaySrNo}</span>
                     </div>
                     <InputField label="Name" id="name" {...register("name", { required: true })} />
@@ -136,26 +136,26 @@ export function DataEntryForm({ onSave, records = [] }) {
                 </div>
 
                 {/* Buttons */}
-                <div className="flex flex-wrap items-center justify-center gap-4 mt-10 pt-4">
-                    <button type="submit" className="px-6 py-2 bg-blue-500 text-white font-medium rounded hover:bg-blue-600 transition-colors">
+                <div className="flex flex-wrap items-center justify-center gap-4 mt-16 pt-8">
+                    <button type="submit" className="w-32 h-10 bg-[#4472c4] text-white text-sm font-normal hover:opacity-90 transition-opacity rounded-none">
                         Save Record
                     </button>
-                    <button type="button" onClick={handleNewRecord} className="px-6 py-2 bg-blue-500 text-white font-medium rounded hover:bg-blue-600 transition-colors">
+                    <button type="button" onClick={handleNewRecord} className="w-32 h-10 bg-[#4472c4] text-white text-sm font-normal hover:opacity-90 transition-opacity rounded-none">
                         New Record
                     </button>
-                    <button type="button" onClick={handleFirst} className="px-6 py-2 bg-blue-500 text-white font-medium rounded hover:bg-blue-600 transition-colors">
+                    <button type="button" onClick={handleFirst} className="w-32 h-10 bg-[#4472c4] text-white text-sm font-normal hover:opacity-90 transition-opacity rounded-none">
                         First Record
                     </button>
-                    <button type="button" onClick={handlePrev} className="px-6 py-2 bg-blue-500 text-white font-medium rounded hover:bg-blue-600 transition-colors">
+                    <button type="button" onClick={handlePrev} className="w-32 h-10 bg-[#4472c4] text-white text-sm font-normal hover:opacity-90 transition-opacity rounded-none">
                         Previous Record
                     </button>
-                    <button type="button" onClick={handleNext} className="px-6 py-2 bg-blue-500 text-white font-medium rounded hover:bg-blue-600 transition-colors">
+                    <button type="button" onClick={handleNext} className="w-32 h-10 bg-[#4472c4] text-white text-sm font-normal hover:opacity-90 transition-opacity rounded-none">
                         Next Record
                     </button>
-                    <button type="button" onClick={handleLast} className="px-6 py-2 bg-blue-500 text-white font-medium rounded hover:bg-blue-600 transition-colors">
+                    <button type="button" onClick={handleLast} className="w-32 h-10 bg-[#4472c4] text-white text-sm font-normal hover:opacity-90 transition-opacity rounded-none">
                         Last Record
                     </button>
-                    <button type="submit" className="px-6 py-2 bg-red-600 text-white font-medium rounded hover:bg-red-700 transition-colors">
+                    <button type="submit" className="w-32 h-10 bg-[#c00000] text-white text-sm font-normal hover:opacity-90 transition-opacity rounded-none">
                         Submit
                     </button>
                 </div>
