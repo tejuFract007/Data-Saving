@@ -27,7 +27,7 @@ You need to upload your code to GitHub so Render can access it.
     git add .
     git commit -m "Final version for client"
     git branch -M main
-    git remote add origin https://github.com/YOUR_USERNAME/data-saver-app.git
+    git remote add origin https://github.com/tejuFract007/Data-Saving.git
     git push -u origin main
     ```
     *(Replace `YOUR_USERNAME` with your actual GitHub username)*.

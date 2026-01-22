@@ -11,7 +11,7 @@ function App() {
     <BrowserRouter>
       <Layout>
         <Routes>
-          <Route path="/" element={<DataEntryForm onSave={addRecord} />} />
+          <Route path="/" element={<DataEntryForm onSave={addRecord} records={records} />} />
           <Route path="/records" element={<RecordList records={records} onDelete={deleteRecord} />} />
         </Routes>
       </Layout>

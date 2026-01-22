@@ -21,6 +21,9 @@ const Record = sequelize.define('Record', {
     customId: {
         type: DataTypes.STRING
     },
+    working: {
+        type: DataTypes.STRING
+    },
     mobile: {
         type: DataTypes.STRING
     },
