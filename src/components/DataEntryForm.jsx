@@ -87,7 +87,7 @@ export function DataEntryForm({ onSave, records = [] }) {
 
     const InputField = ({ label, id, type = "text", ...rest }) => (
         <div className="flex items-center">
-            <label htmlFor={id} className="w-28 text-sm text-slate-700 font-normal">{label}:</label>
+            <label htmlFor={id} className="w-32 text-sm text-slate-700 font-normal whitespace-nowrap">{label}:</label>
             <input
                 id={id}
                 type={type}
@@ -98,18 +98,16 @@ export function DataEntryForm({ onSave, records = [] }) {
     );
 
     return (
-        <div className="w-full max-w-7xl mx-auto px-4 py-8 bg-white min-h-screen">
-            <div className="mb-8 pl-1">
-                <h1 className="text-xl font-bold text-slate-800">Crowd Manpower and security services pvt Ltd</h1>
-            </div>
+        <div className="w-full max-w-full mx-auto px-4 py-8 bg-white min-h-screen">
+
 
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
                 {/* Grid Layout */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-6">
 
                     {/* Row 1 */}
                     <div className="flex items-center">
-                        <span className="w-28 text-sm text-slate-700 font-normal">Sr No:</span>
+                        <span className="w-32 text-sm text-slate-700 font-normal whitespace-nowrap">Sr No:</span>
                         <span className="font-semibold text-slate-900">{displaySrNo}</span>
                     </div>
                     <InputField label="Name" id="name" {...register("name", { required: true })} />
